@@ -1,7 +1,6 @@
 import { ButtonLink } from '@birdycom/omniaui-react';
 import { Head, Link, usePage } from '@inertiajs/react';
 import AppLogo from '@/components/app-logo';
-import { Icon } from '@/components/icon';
 import { dashboard, login } from '@/routes';
 /* @chisel-registration */
 import { register } from '@/routes';
@@ -9,32 +8,26 @@ import { register } from '@/routes';
 
 const features = [
     {
-        icon: 'mdi:account-lock-outline',
         title: 'Authentication',
         text: 'Log in, register, forgot and reset password, e-mail verification.',
     },
     {
-        icon: 'mdi:shield-check-outline',
         title: 'Two-factor',
         text: 'Authenticator apps with QR code setup and recovery codes.',
     },
     {
-        icon: 'mdi:fingerprint',
         title: 'Passkeys',
         text: 'Sign in with Face ID, Touch ID or a security key.',
     },
     {
-        icon: 'mdi:cog-outline',
         title: 'Settings',
         text: 'Profile, password, appearance and account deletion.',
     },
     {
-        icon: 'mdi:theme-light-dark',
         title: 'Light and dark',
         text: 'Follows the system, or the choice saved in the settings.',
     },
     {
-        icon: 'material-symbols:interests-outline',
         title: 'Webicons',
         text: 'MDI, Material Symbols, flags, spinners and more: only the icons you use are bundled.',
     },
@@ -157,8 +150,7 @@ export default function Welcome() {
                                 Laravel · Inertia · React · OmniaUI
                             </p>
                             <h1 className="oc-display">
-                                Your app starts{' '}
-                                <span className="oc-text-gradient">here</span>.
+                                Your app starts here.
                             </h1>
                             <p className="oc-lead">
                                 Sign-in, two-factor, passkeys and settings are
@@ -186,29 +178,8 @@ export default function Welcome() {
                             </div>
                         </div>
                         <div className="app-welcome-code">
-                            <span
-                                className="oc-icon-tile oc-icon-tile--float oc-accent--green"
-                                aria-hidden="true"
-                            >
-                                <Icon icon="mdi:shield-check-outline" />
-                            </span>
-                            <span
-                                className="oc-icon-tile oc-icon-tile--float oc-accent--violet"
-                                aria-hidden="true"
-                            >
-                                <Icon icon="mdi:fingerprint" />
-                            </span>
-                            <span
-                                className="oc-icon-tile oc-icon-tile--float oc-accent--orange"
-                                aria-hidden="true"
-                            >
-                                <Icon icon="mdi:palette-outline" />
-                            </span>
                             <div className="oc-code-window">
                                 <div className="oc-code-window__bar">
-                                    <i></i>
-                                    <i></i>
-                                    <i></i>
                                     <span className="oc-code-window__title">
                                         terminal
                                     </span>
@@ -248,9 +219,6 @@ export default function Welcome() {
                                 key={item.title}
                                 className="oc-block-feature-card"
                             >
-                                <div className="oc-block-feature-icon">
-                                    <Icon icon={item.icon} />
-                                </div>
                                 <h3>{item.title}</h3>
                                 <p>{item.text}</p>
                             </div>
@@ -262,8 +230,7 @@ export default function Welcome() {
                     <div className="oc-container">
                         <p className="oc-eyebrow">Make it yours</p>
                         <h2 className="oc-display oc-display--md">
-                            From install to{' '}
-                            <span className="oc-text-gradient">launch</span>.
+                            From install to launch.
                         </h2>
                         <ol className="oc-steps">
                             {steps.map((step) => (
