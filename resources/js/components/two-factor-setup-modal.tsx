@@ -37,7 +37,10 @@ function GridScanIcon() {
                         <div key={`row-${i + 1}`} className="border-b" />
                     ))}
                 </div>
-                <Icon icon="mdi:qrcode-scan" className="size-1.5 relative z-20" />
+                <Icon
+                    icon="mdi:qrcode-scan"
+                    className="size-1.5 relative z-20"
+                />
             </div>
         </div>
     );

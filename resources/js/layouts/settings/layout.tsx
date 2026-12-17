@@ -74,9 +74,7 @@ export default function SettingsLayout({ children }: PropsWithChildren) {
                 <Separator className="m-block-1.5 lg:hidden" />
 
                 <div className="md:max-w-2xl flex-1">
-                    <section className="max-w-xl space-y-3">
-                        {children}
-                    </section>
+                    <section className="max-w-xl space-y-3">{children}</section>
                 </div>
             </div>
         </div>
