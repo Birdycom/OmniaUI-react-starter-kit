@@ -58,7 +58,7 @@ export default function TwoFactorRecoveryCodes({
         <Card>
             <CardHeader>
                 <CardTitle className="gap-0.7 flex">
-                    <Icon icon="mdi:lock-outline" className="size-4" />
+                    <Icon icon="mdi:lock-outline" className="size-1" />
                     2FA recovery codes
                 </CardTitle>
                 <CardDescription>
@@ -76,7 +76,7 @@ export default function TwoFactorRecoveryCodes({
                     >
                         <Icon
                             icon={recoveryCodeIcon}
-                            className="size-4"
+                            className="size-1"
                             aria-hidden="true"
                         />
                         {codesAreVisible ? 'Hide' : 'View'} recovery codes
@@ -110,7 +110,7 @@ export default function TwoFactorRecoveryCodes({
                     className={`relative overflow-hidden transition-all duration-300 ${codesAreVisible ? 'h-auto opacity-100' : 'h-0 opacity-0'}`}
                     aria-hidden={!codesAreVisible}
                 >
-                    <div className="mt-0.7 space-y-3">
+                    <div className="mt-0.7 space-y-0.7">
                         {errors?.length ? (
                             <AlertError errors={errors} />
                         ) : (
@@ -133,7 +133,7 @@ export default function TwoFactorRecoveryCodes({
                                         ))
                                     ) : (
                                         <div
-                                            className="space-y-2"
+                                            className="space-y-0.5"
                                             aria-label="Loading recovery codes"
                                         >
                                             {Array.from(

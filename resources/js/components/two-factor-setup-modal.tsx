@@ -37,7 +37,7 @@ function GridScanIcon() {
                         <div key={`row-${i + 1}`} className="border-b" />
                     ))}
                 </div>
-                <Icon icon="mdi:qrcode-scan" className="size-6 relative z-20" />
+                <Icon icon="mdi:qrcode-scan" className="size-1.5 relative z-20" />
             </div>
         </div>
     );
@@ -90,7 +90,7 @@ function TwoFactorSetupStep({
                         </div>
                     </div>
 
-                    <div className="space-x-5 flex w-full">
+                    <div className="space-x-1.2 flex w-full">
                         <Button className="w-full" onClick={onNextStep}>
                             {buttonText}
                         </Button>
@@ -103,7 +103,7 @@ function TwoFactorSetupStep({
                         </span>
                     </div>
 
-                    <div className="space-x-2 flex w-full">
+                    <div className="space-x-0.5 flex w-full">
                         <div className="align-items-stretch round-6 flex w-full overflow-hidden border">
                             {!manualSetupKey ? (
                                 <div className="align-items-center app-surface-muted p-0.7 flex h-full w-full justify-center">
@@ -169,9 +169,9 @@ function TwoFactorVerificationStep({
                 <>
                     <div
                         ref={pinInputContainerRef}
-                        className="space-y-3 relative w-full"
+                        className="space-y-0.7 relative w-full"
                     >
-                        <div className="align-items-center space-y-3 p-block-0.5 flex w-full flex-col">
+                        <div className="align-items-center space-y-0.7 p-block-0.5 flex w-full flex-col">
                             <InputOTP
                                 id="otp"
                                 name="code"
@@ -200,7 +200,7 @@ function TwoFactorVerificationStep({
                             />
                         </div>
 
-                        <div className="space-x-5 flex w-full">
+                        <div className="space-x-1.2 flex w-full">
                             <Button
                                 type="button"
                                 variant="outline"
@@ -331,7 +331,7 @@ export default function TwoFactorSetupModal({
                     </DialogDescription>
                 </DialogHeader>
 
-                <div className="align-items-center space-y-5 flex flex-col">
+                <div className="align-items-center space-y-1.2 flex flex-col">
                     {showVerificationStep ? (
                         <TwoFactorVerificationStep
                             onClose={handleClose}

@@ -18,12 +18,12 @@ export default function AuthSplitLayout({
                     href={home()}
                     className="align-items-center font-1.1 font-medium relative z-20 flex"
                 >
-                    <AppLogoIcon className="mr-0.5 size-8 text-white fill-current" />
+                    <AppLogoIcon className="mr-0.5 size-2 text-white fill-current" />
                     {name}
                 </Link>
             </div>
             <div className="lg:p-2 w-full">
-                <div className="m-inline-auto space-y-6 flex w-full flex-col justify-center">
+                <div className="m-inline-auto space-y-1.5 flex w-full flex-col justify-center">
                     <Link
                         href={home()}
                         className="align-items-center lg:hidden relative z-20 flex justify-center"

@@ -18,12 +18,12 @@ export default function AuthSimpleLayout({
                             className="align-items-center gap-0.5 font-medium flex flex-col"
                         >
                             <div className="mb-0.2 h-2.2 w-2.2 align-items-center round-3 flex justify-center">
-                                <AppLogoIcon className="size-9 dark:text-white fill-current text-[var(--foreground)]" />
+                                <AppLogoIcon className="size-2.2 dark:text-white fill-current text-[var(--foreground)]" />
                             </div>
                             <span className="sr-only">{title}</span>
                         </Link>
 
-                        <div className="space-y-2 text-center">
+                        <div className="space-y-0.5 text-center">
                             <h1 className="font-1.2 font-medium">{title}</h1>
                             <p className="font-0.8 app-fg-muted text-center">
                                 {description}

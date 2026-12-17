@@ -27,7 +27,7 @@ export default function AuthCardLayout({
                     className="align-items-center gap-0.5 align-self-center font-medium flex"
                 >
                     <div className="h-2.2 w-2.2 align-items-center flex justify-center">
-                        <AppLogoIcon className="size-9 text-black dark:text-white fill-current" />
+                        <AppLogoIcon className="size-2.2 text-black dark:text-white fill-current" />
                     </div>
                 </Link>
 

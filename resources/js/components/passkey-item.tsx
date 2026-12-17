@@ -34,7 +34,7 @@ export default function PasskeyItem({ passkey, onDelete }: Props) {
                         className="h-1.2 w-1.2 app-fg-muted"
                     />
                 </div>
-                <div className="space-y-1">
+                <div className="space-y-0.2">
                     <div className="align-items-center gap-0.6 flex">
                         <p className="font-medium letterspacing-1">
                             {passkey.name}

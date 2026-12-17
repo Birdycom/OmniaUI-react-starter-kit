@@ -53,10 +53,10 @@ export default function TwoFactorChallenge() {
         <>
             <Head title="Two-factor authentication" />
 
-            <div className="space-y-6">
+            <div className="space-y-1.5">
                 <Form
                     {...store.form()}
-                    className="space-y-4"
+                    className="space-y-1"
                     resetOnError
                     resetOnSuccess={!showRecoveryInput}
                 >
@@ -76,7 +76,7 @@ export default function TwoFactorChallenge() {
                                     />
                                 </>
                             ) : (
-                                <div className="align-items-center space-y-3 flex flex-col justify-center text-center">
+                                <div className="align-items-center space-y-0.7 flex flex-col justify-center text-center">
                                     <div className="align-items-center flex w-full justify-center">
                                         <InputOTP
                                             name="code"

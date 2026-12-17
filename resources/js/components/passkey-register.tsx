@@ -75,7 +75,7 @@ export default function PasskeyRegistration({ onSuccess }: Props) {
     return (
         <form
             onSubmit={handleSubmit}
-            className="space-y-4 rounded-lg app-surface-muted p-1 border"
+            className="space-y-1 rounded-lg app-surface-muted p-1 border"
         >
             <div className="gap-0.5 grid">
                 <Label htmlFor="passkey-name">Passkey name</Label>

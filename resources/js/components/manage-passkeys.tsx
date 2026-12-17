@@ -47,7 +47,7 @@ export default function ManagePasskeys(props: Props) {
     }
 
     return (
-        <div className="space-y-6">
+        <div className="space-y-1.5">
             <Heading
                 variant="small"
                 title="Passkeys"

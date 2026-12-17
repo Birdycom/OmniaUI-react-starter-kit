@@ -39,10 +39,10 @@ export default function SettingsLayout({ children }: PropsWithChildren) {
                 description="Manage your profile and account settings"
             />
 
-            <div className="lg:flex-row lg:space-x-12 flex flex-col">
+            <div className="lg:flex-row lg:space-x-3 flex flex-col">
                 <aside className="max-w-xl lg:w-12 w-full">
                     <nav
-                        className="space-y-1 space-x-0 flex flex-col"
+                        className="space-y-0.2 space-x-0 flex flex-col"
                         aria-label="Settings"
                     >
                         {sidebarNavItems.map((item, index) => (
@@ -74,7 +74,7 @@ export default function SettingsLayout({ children }: PropsWithChildren) {
                 <Separator className="m-block-1.5 lg:hidden" />
 
                 <div className="md:max-w-2xl flex-1">
-                    <section className="max-w-xl space-y-12">
+                    <section className="max-w-xl space-y-3">
                         {children}
                     </section>
                 </div>

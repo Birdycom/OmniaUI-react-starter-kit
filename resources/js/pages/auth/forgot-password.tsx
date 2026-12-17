@@ -20,7 +20,7 @@ export default function ForgotPassword({ status }: { status?: string }) {
                 </div>
             )}
 
-            <div className="space-y-6">
+            <div className="space-y-1.5">
                 <Form {...email.form()}>
                     {({ processing, errors }) => (
                         <>
@@ -57,7 +57,7 @@ export default function ForgotPassword({ status }: { status?: string }) {
                     )}
                 </Form>
 
-                <div className="space-x-1 font-0.8 app-fg-muted text-center">
+                <div className="space-x-0.2 font-0.8 app-fg-muted text-center">
                     <span>Or, return to</span>
                     <TextLink href={login()}>log in</TextLink>
                 </div>
