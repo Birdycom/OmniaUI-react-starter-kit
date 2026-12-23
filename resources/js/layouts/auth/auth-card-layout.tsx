@@ -20,7 +20,7 @@ export default function AuthCardLayout({
     description?: string;
 }>) {
     return (
-        <div className="align-items-center gap-1.5 app-surface-muted p-1.5 md:p-10 flex min-h-svh flex-col justify-center">
+        <div className="align-items-center gap-1.5 app-surface-muted p-1.5 md:p-2.5 flex min-h-svh flex-col justify-center">
             <div className="max-w-md gap-1.5 flex w-full flex-col">
                 <Link
                     href={home()}
